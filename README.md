@@ -1,11 +1,11 @@
-<h1 align="center">Hi, it's Shivam 👋</h1>
+<h1 align="center">Hi, I'm Shivam 👋 Aspiring Data Analyst</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=100000&color=00A651&center=true&vCenter=true&repeat=false&width=750&height=45&lines=I+turn+data+into+insights+and+build+things+with+Python+%26+SQL." alt="I turn data into insights and build things with Python & SQL." />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=20&duration=3500&pause=1800&color=00A651&center=true&vCenter=true&repeat=true&width=1050&height=45&lines=I+turn+raw+data+into+dashboards+and+business+insights+using+SQL%2C+Power+BI+%26+Excel.;Data+Analyst+%C2%B7+SQL+%C2%B7+Power+BI+%C2%B7+Tableau+%C2%B7+Excel;Turning+data+into+insights" alt="I turn raw data into dashboards and business insights using SQL, Power BI & Excel." />
 </p>
 
 <p align="center">
-  <b>Data Analyst · SQL · Power BI · Tableau · Excel · Python</b>
+  <b>🎯 Looking for Data Analyst internships & entry-level roles (2027)</b>
 </p>
 
 <p align="center">👇 <b>Click a button to see my work or get in touch</b></p>
@@ -111,3 +111,8 @@ Contributing to open source Python projects on GitHub as part of my daily practi
 <p align="center">
   <img height="170" src="https://streak-stats.demolab.com/?user=shivamraut747-ux&theme=dark&hide_border=true&background=0D1117&ring=00A651&fire=00A651&currStreakLabel=00A651" alt="GitHub streak" />
 </p>
+
+---
+
+### 📫 Let's connect
+Check out my work at [shivamraut.me](https://shivamraut.me) or message me on [LinkedIn](https://www.linkedin.com/in/shivam-raut-9a9986376).
