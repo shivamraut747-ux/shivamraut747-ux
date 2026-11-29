@@ -5,8 +5,7 @@
 </p>
 
 <p align="center">
-  <b>Data Analyst · SQL · Power BI · Tableau · Excel · Python</b><br/>
-  Dashboards · Data Cleaning · Exploratory Analysis · Sales Forecasting
+  <b>Data Analyst · SQL · Power BI · Tableau · Excel · Python</b>
 </p>
 
 <p align="center">👇 <b>Click a button to see my work or get in touch</b></p>
@@ -92,7 +91,6 @@ Contributing to open source Python projects on GitHub as part of my daily practi
 |---|---|
 | [🛒 Blinkit Sales Analysis](https://github.com/shivamraut747-ux/blinkit-sales-analysis-excel-dashboard) | Analyzes 8,523 grocery item records with pivot tables, slicers and KPIs: sales by item type, fat content, outlet size/type and location tier |
 | [🏬 Superstore Sales Forecast](https://github.com/shivamraut747-ux/Superstore-sales-forecast) | End-to-end Power BI dashboard using SQL and DAX to analyze retail sales and forecast trends |
-| [🧩 LeetCode Solutions](https://github.com/shivamraut747-ux/leetcode-solutions) | My SQL and Python problem solutions, updated regularly |
 
 **🤖 Machine Learning**
 
@@ -113,4 +111,3 @@ Contributing to open source Python projects on GitHub as part of my daily practi
 <p align="center">
   <img height="170" src="https://streak-stats.demolab.com/?user=shivamraut747-ux&theme=dark&hide_border=true&background=0D1117&ring=00A651&fire=00A651&currStreakLabel=00A651" alt="GitHub streak" />
 </p>
-
