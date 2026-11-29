@@ -92,18 +92,19 @@ Contributing to open source Python projects on GitHub as part of my daily practi
 | [🛒 Blinkit Sales Analysis](https://github.com/shivamraut747-ux/blinkit-sales-analysis-excel-dashboard) | Analyzes 8,523 grocery item records with pivot tables, slicers and KPIs: sales by item type, fat content, outlet size/type and location tier |
 | [🏬 Superstore Sales Forecast](https://github.com/shivamraut747-ux/Superstore-sales-forecast) | End-to-end Power BI dashboard using SQL and DAX to analyze retail sales and forecast trends |
 
-**🤖 Machine Learning**
+**🤖 Machine Learning & Computer Vision**
 
 | Project | What it does |
 |---|---|
-| [📧 Spam Email Detection](https://github.com/shivamraut747-ux/Spam-Email-Detection) | ML model that classifies emails as spam or not spam |
+| [🩸 Blood Cell Classifier](https://github.com/shivamraut747-ux/Blood-Cell-Classifier) | EfficientNetB3 model that classifies 6 white blood cell types from blood smear images with 97.5% test accuracy, served through a Streamlit app |
+| [🎓 Face Detection System](https://github.com/shivamraut747-ux/Face-Detection-System) | Real-time face recognition attendance system with OpenCV and Streamlit, with duplicate detection, an admin dashboard and CSV reports |
+| [📧 Spam Email Detection](https://github.com/shivamraut747-ux/Spam-Email-Detection) | SVM-based classifier (97.9% accuracy) that labels emails as spam or ham, with a Streamlit app for single and batch `.mbox` predictions |
 
 **🌐 Web**
 
 | Project | What it does |
 |---|---|
-| [💼 Personal Portfolio](https://github.com/shivamraut747-ux/shivam-raut-personal-portfolio) | My personal portfolio website, built with AI-assisted (vibe) coding |
-
+| [💼 Personal Portfolio](https://github.com/shivamraut747-ux/shivam-raut-personal-portfolio) | My personal portfolio website, live at [shivamraut.me](https://shivamraut.me) |
 ---
 
 ### 📈 GitHub Activity
