@@ -1,29 +1,21 @@
 <h1 align="center">Hi, it's Shivam 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=100000&color=00A651&center=true&vCenter=true&repeat=false&width=750&lines=I+turn+data+into+insights+and+build+things+with+Python+%26+SQL." alt="I turn data into insights and build things with Python & SQL." />
-</p>
-
-<h3 align="center">Data Analyst · Machine Learning · Python & SQL</h3>
-
-<p align="center">
-  Engineering '27 · Open Source Contributor · Maharashtra, India
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=100000&color=00A651&center=true&vCenter=true&repeat=false&width=750&height=45&lines=I+turn+data+into+insights+and+build+things+with+Python+%26+SQL." alt="I turn data into insights and build things with Python & SQL." />
 </p>
 
 <p align="center">
-  <a href="https://shivamraut.me"><img src="https://img.shields.io/badge/Portfolio-shivamraut.me-black?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/shivam-raut-9a9986376"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <b>Data Analyst · SQL · Power BI · Tableau · Excel · Python</b><br/>
+  Dashboards · Data Cleaning · Exploratory Analysis · Sales Forecasting
 </p>
 
----
+<p align="center">👇 <b>Click a button to see my work or get in touch</b></p>
 
-### 🔭 What I'm up to
-- 📊 Turning raw data into dashboards and insights with **SQL, Power BI, Tableau and Excel**
-- 🧠 Building machine learning projects in **Python**
-- 🧩 Solving SQL problems on LeetCode and pushing the solutions here
-- 🌐 Contributing to open source Python projects on GitHub
-
----
+<p align="center">
+  <a href="https://shivamraut.me"><img src="https://img.shields.io/badge/%F0%9F%8C%90_View_My_Portfolio_%E2%86%92-00A651?style=for-the-badge"/></a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/shivam-raut-9a9986376"><img src="https://img.shields.io/badge/%F0%9F%92%BC_Connect_on_LinkedIn_%E2%86%92-0A66C2?style=for-the-badge"/></a>
+</p>
 
 ### 🛠️ Skills
 
@@ -69,6 +61,14 @@
 ![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+### 🔭 What I'm up to
+- 📊 Turning raw data into dashboards and insights with **SQL, Power BI, Tableau and Excel**
+- 🧠 Building machine learning projects in **Python**
+- 🧩 Solving SQL problems on LeetCode and pushing the solutions here
+- 🌐 Contributing to open source Python projects on GitHub
 
 ---
 
