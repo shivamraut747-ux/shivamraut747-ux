@@ -111,8 +111,3 @@ Contributing to open source Python projects on GitHub as part of my daily practi
 <p align="center">
   <img height="170" src="https://streak-stats.demolab.com/?user=shivamraut747-ux&theme=dark&hide_border=true&background=0D1117&ring=00A651&fire=00A651&currStreakLabel=00A651" alt="GitHub streak" />
 </p>
-
----
-
-### 📫 Let's connect
-Check out my work at [shivamraut.me](https://shivamraut.me) or message me on [LinkedIn](https://www.linkedin.com/in/shivam-raut-9a9986376).
