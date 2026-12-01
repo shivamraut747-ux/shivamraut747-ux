@@ -89,6 +89,7 @@ Contributing to open source Python projects on GitHub as part of my daily practi
 
 | Project | What it does |
 |---|---|
+| [🛍️ Customer Shopping Behavior Analysis](https://github.com/shivamraut747-ux/customer-shopping-behavior-analysis) | End-to-end customer analytics project on 3,900 retail purchases: Python cleaning, 15 MySQL queries and a Power BI dashboard |
 | [🛒 Blinkit Sales Analysis](https://github.com/shivamraut747-ux/blinkit-sales-analysis-excel-dashboard) | Analyzes 8,523 grocery item records with pivot tables, slicers and KPIs: sales by item type, fat content, outlet size/type and location tier |
 | [🏬 Superstore Sales Forecast](https://github.com/shivamraut747-ux/Superstore-sales-forecast) | End-to-end Power BI dashboard using SQL and DAX to analyze retail sales and forecast trends |
 
